@@ -1,4 +1,4 @@
-# NEURALMIX AI
+# Beat Grid
 ### "Feel the Music. Let AI Mix It."
 
 An intelligent DJ music mixing platform. Upload three tracks, let the AI analyze BPM, musical key and energy, calculate compatibility, pick the optimal order, synchronize beats and produce a downloadable DJ-style mashup.
@@ -111,7 +111,7 @@ python tests/e2e_test.py
 ## Project Structure
 
 ```
-AI DJ/
+beat-grid/
 ├── frontend/              # React + Vite + TypeScript + Tailwind
 │   ├── src/
 │   │   ├── pages/         # Landing, Studio, Analysis, MixStudio, Player
