@@ -47,8 +47,8 @@ async def upload_songs(
     """Upload 1–3 audio files. Returns list of Song records."""
     if not files:
         raise HTTPException(status_code=422, detail="No files provided.")
-    if len(files) > 3:
-        raise HTTPException(status_code=422, detail="Maximum 3 files allowed.")
+    if len(files) > 10:
+        raise HTTPException(status_code=422, detail="Maximum 10 files allowed.")
 
     results = []
     for file in files:
